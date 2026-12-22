@@ -48,642 +48,265 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#12463E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@500;700&family=Zen+Maru+Gothic:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20261223">
 </head>
 <body>
+<!-- icons: Lucide (ISC License) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="i-award" viewBox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526" /> <circle cx="12" cy="8" r="6" /></symbol>
+<symbol id="i-clipboard-check" viewBox="0 0 24 24"><rect width="8" height="4" x="8" y="2" rx="1" ry="1" /> <path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2" /> <path d="m9 14 2 2 4-4" /></symbol>
+<symbol id="i-coffee" viewBox="0 0 24 24"><path d="M10 2v2" /> <path d="M14 2v2" /> <path d="M16 8a1 1 0 0 1 1 1v8a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1h14a4 4 0 1 1 0 8h-1" /> <path d="M6 2v2" /></symbol>
+<symbol id="i-file-text" viewBox="0 0 24 24"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /> <path d="M14 2v5a1 1 0 0 0 1 1h5" /> <path d="M10 9H8" /> <path d="M16 13H8" /> <path d="M16 17H8" /></symbol>
+<symbol id="i-house-heart" viewBox="0 0 24 24"><path d="M8.62 13.8A2.25 2.25 0 1 1 12 10.836a2.25 2.25 0 1 1 3.38 2.966l-2.626 2.856a.998.998 0 0 1-1.507 0z" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-6a2 2 0 0 1 2.582 0l7 6A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></symbol>
+<symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /> <circle cx="12" cy="10" r="3" /></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol>
+<symbol id="i-message-circle" viewBox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></symbol>
+<symbol id="i-messages-square" viewBox="0 0 24 24"><path d="M16 10a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 14.286V4a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" /> <path d="M20 9a2 2 0 0 1 2 2v10.286a.71.71 0 0 1-1.212.502l-2.202-2.202A2 2 0 0 0 17.172 19H10a2 2 0 0 1-2-2v-1" /></symbol>
+<symbol id="i-package-open" viewBox="0 0 24 24"><path d="M12 22v-9" /> <path d="M15.17 2.21a1.67 1.67 0 0 1 1.63 0L21 4.57a1.93 1.93 0 0 1 0 3.36L8.82 14.79a1.66 1.66 0 0 1-1.64 0L3 12.43a1.93 1.93 0 0 1 0-3.36z" /> <path d="M20 13v3.87a2.06 2.06 0 0 1-1.11 1.83l-6 3.08a1.93 1.93 0 0 1-1.78 0l-6-3.08A2.06 2.06 0 0 1 4 16.87V13" /> <path d="M21 12.43a1.93 1.93 0 0 0 0-3.36L8.83 2.2a1.64 1.64 0 0 0-1.63 0L3 4.57a1.93 1.93 0 0 0 0 3.36l12.18 6.86a1.64 1.64 0 0 0 1.63 0z" /></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14" /> <path d="M12 5v14" /></symbol>
+<symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /> <path d="m9 12 2 2 4-4" /></symbol>
+<symbol id="i-sprout" viewBox="0 0 24 24"><path d="M14 9.536V7a4 4 0 0 1 4-4h1.5a.5.5 0 0 1 .5.5V5a4 4 0 0 1-4 4 4 4 0 0 0-4 4c0 2 1 3 1 5a5 5 0 0 1-1 3" /> <path d="M4 9a5 5 0 0 1 8 4 5 5 0 0 1-8-4" /> <path d="M5 21h14" /></symbol>
+<symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M12 13v7a2 2 0 0 0 4 0" /> <path d="M12 2v2" /> <path d="M20.992 13a1 1 0 0 0 .97-1.274 10.284 10.284 0 0 0-19.923 0A1 1 0 0 0 3 13z" /></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol>
+<symbol id="seal" viewBox="0 0 48 48"><rect width="48" height="48" rx="9" fill="#C8402F"/><rect x="3.5" y="3.5" width="41" height="41" rx="6" fill="none" stroke="#fff" stroke-width="1.4"/><path transform="translate(24 24) scale(0.0325 -0.0325) translate(-501 -378)" fill="#fff" d="M69 776 77 748H328C342 748 351 753 354 764C320 796 263 842 263 842L213 776ZM67 522 75 493H332C345 493 355 498 358 509C326 540 272 583 272 583L225 522ZM67 389 75 361H332C345 361 355 366 358 377C326 408 272 451 272 451L225 389ZM845 528C835 456 821 388 801 324C788 407 783 501 780 600H944C958 600 968 605 971 616C948 636 917 660 895 677C959 678 992 790 809 811L800 805C824 778 849 732 853 692L860 688L811 628H779L777 801C803 805 811 817 813 830L668 845L675 628H520L403 671V646C365 681 307 727 307 727L251 653H24L32 625H381C391 625 399 628 403 635V386C403 227 397 54 314 -82L325 -90C404 -29 448 46 473 124C491 118 504 110 513 100C524 87 525 56 525 27C563 27 592 42 614 62C650 94 658 172 659 404C673 406 683 410 689 415C699 322 712 237 734 163C686 72 624 -4 548 -60L560 -71C639 -31 706 23 761 88C779 47 801 10 827 -21C863 -63 928 -107 967 -62C984 -44 982 -24 952 29L968 208L957 209C944 166 923 107 910 81C903 63 898 63 886 78C863 106 845 143 831 187C879 268 915 361 939 462C961 461 974 470 978 482ZM504 600H677C679 540 683 482 688 427L608 492L562 445H504ZM504 416H572C571 234 568 162 554 147C550 141 544 140 530 140L478 142C501 225 504 311 504 386ZM246 229V47H163V229ZM63 258V-79H78C120 -79 163 -56 163 -47V19H246V-29H263C297 -29 345 -7 346 1V216C363 220 375 227 381 234L283 306L237 258H166L63 300Z"/></symbol>
+</svg>
+  <a class="skip" href="#main">本文へ移動</a>
 
-  <!-- ヘッダー -->
   <header class="header" id="top">
-    <div class="container header-inner">
-      <a href="#top" class="logo">
-        <svg class="logo-mark" viewBox="0 0 36 36" fill="none">
-          <rect width="36" height="36" rx="10" fill="#0d9488"/>
-          <circle cx="18" cy="13" r="5" fill="white"/>
-          <path d="M8 30c0-5.5 4.5-10 10-10s10 4.5 10 10" stroke="white" stroke-width="2.2" stroke-linecap="round" fill="none"/>
-        </svg>
-        <span class="logo-name">トータルサポート誠</span>
-      </a>
-      <button class="nav-toggle" id="navToggle" aria-label="メニュー">
-        <span></span><span></span><span></span>
-      </button>
-      <nav class="nav" id="nav">
-        <ul>
-          <li><a href="#worry">お悩み</a></li>
-          <li><a href="#services">サービス</a></li>
-          <li><a href="#about">プロフィール</a></li>
-          <li><a href="#faq">FAQ</a></li>
-          <li><a href="https://lin.ee/sNNO4o9" class="nav-line" target="_blank" rel="noopener">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.03 2 11c0 3.44 2 6.44 5.03 8.2L6 22l3.17-1.6C10.04 20.78 11 21 12 21c5.52 0 10-4.03 10-9S17.52 2 12 2z"/></svg>
-            LINE相談
-          </a></li>
-          <li><a href="#contact" class="nav-btn">無料相談する →</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
-
-  <!-- ヒーロー -->
-  <section class="hero">
-    <div class="container hero-inner">
-      <div class="hero-text">
-        <p class="hero-label">トータルサポート誠｜大阪の社会福祉士・介護福祉士が対応</p>
-        <h1 class="hero-title">
-          「どうしたらいいか<br>
-          わからない」<br>
-          <em>その一言から、</em><br>
-          始めましょう。
-        </h1>
-        <p class="hero-desc">老人ホーム探し・介護相談・家財整理・生活困窮まで。<br>専門家がまるごとサポートします。</p>
-        <div class="hero-btns">
-          <a href="https://lin.ee/sNNO4o9" class="btn-line" target="_blank" rel="noopener">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.03 2 11c0 3.44 2 6.44 5.03 8.2L6 22l3.17-1.6C10.04 20.78 11 21 12 21c5.52 0 10-4.03 10-9S17.52 2 12 2z"/></svg>
-            LINEで無料相談
-          </a>
-          <a href="#contact" class="btn-main">無料で相談する <span class="arrow">→</span></a>
-        </div>
-        <p class="hero-note">無理な営業は一切ありません。秘密厳守です。</p>
-      </div>
-      <div class="hero-illust">
-        <svg viewBox="0 0 480 440" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="240" cy="220" r="190" fill="#f0fdf9"/>
-          <circle cx="240" cy="220" r="140" fill="#ccfbef"/>
-          <rect x="100" y="220" width="130" height="130" rx="10" fill="white" stroke="#99f6e4" stroke-width="2"/>
-          <rect x="118" y="240" width="22" height="28" rx="4" fill="#ccfbef"/>
-          <rect x="152" y="240" width="22" height="28" rx="4" fill="#ccfbef"/>
-          <rect x="186" y="240" width="22" height="28" rx="4" fill="#ccfbef"/>
-          <rect x="138" y="282" width="24" height="68" rx="4" fill="#5eead4"/>
-          <polygon points="85,222 165,168 245,222" fill="none" stroke="#0d9488" stroke-width="2.5" stroke-linejoin="round"/>
-          <polygon points="85,222 165,168 245,222" fill="#0d9488" opacity="0.1"/>
-          <circle cx="320" cy="178" r="26" fill="#fcd9bd"/>
-          <path d="M296,168 Q296,148 320,148 Q344,148 344,168" fill="#6b4226"/>
-          <rect x="298" y="204" width="44" height="52" rx="12" fill="#0d9488"/>
-          <rect x="282" y="210" width="18" height="34" rx="9" fill="#0d9488"/>
-          <rect x="340" y="210" width="18" height="34" rx="9" fill="#0d9488"/>
-          <circle cx="291" cy="246" r="7" fill="#fcd9bd"/>
-          <circle cx="349" cy="246" r="7" fill="#fcd9bd"/>
-          <rect x="300" y="226" width="40" height="28" rx="4" fill="white" opacity="0.9"/>
-          <line x1="307" y1="234" x2="333" y2="234" stroke="#0d9488" stroke-width="1.5" stroke-linecap="round"/>
-          <line x1="307" y1="242" x2="328" y2="242" stroke="#0d9488" stroke-width="1.5" stroke-linecap="round"/>
-          <rect x="305" y="256" width="14" height="48" rx="7" fill="#374151"/>
-          <rect x="325" y="256" width="14" height="48" rx="7" fill="#374151"/>
-          <ellipse cx="312" cy="306" rx="11" ry="6" fill="#1f2937"/>
-          <ellipse cx="332" cy="306" rx="11" ry="6" fill="#1f2937"/>
-          <circle cx="380" cy="252" r="20" fill="#fcd9bd"/>
-          <path d="M362,248 Q360,228 380,226 Q400,228 398,248" fill="#e5e7eb"/>
-          <rect x="364" y="272" width="32" height="44" rx="8" fill="#ddd6fe"/>
-          <line x1="396" y1="280" x2="412" y2="330" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
-          <line x1="406" y1="328" x2="418" y2="328" stroke="#92400e" stroke-width="3" stroke-linecap="round"/>
-          <rect x="140" y="92" width="172" height="54" rx="14" fill="white" stroke="#5eead4" stroke-width="1.5" filter="url(#bs)"/>
-          <polygon points="214,146 226,146 220,158" fill="white" stroke="#5eead4" stroke-width="1.5" stroke-linejoin="round"/>
-          <text x="156" y="114" font-family="'Noto Sans JP',sans-serif" font-size="11" fill="#0f766e" font-weight="700">何でも相談してください</text>
-          <text x="156" y="134" font-family="'Noto Sans JP',sans-serif" font-size="10" fill="#6b7280">ご相談・老人ホーム紹介は無料</text>
-          <rect x="270" y="174" width="108" height="46" rx="12" fill="white" stroke="#e9d5ff" stroke-width="1.5" filter="url(#bs)"/>
-          <polygon points="282,220 294,220 288,230" fill="white" stroke="#e9d5ff" stroke-width="1.5" stroke-linejoin="round"/>
-          <text x="283" y="194" font-family="'Noto Sans JP',sans-serif" font-size="10" fill="#7c3aed" font-weight="700">施設を探したい</text>
-          <text x="279" y="210" font-family="'Noto Sans JP',sans-serif" font-size="10" fill="#6b7280">でも何から始めれば…</text>
-          <path d="M234 290 C234 285 228 280 224 284 C220 280 214 285 214 290 C214 298 224 306 224 306 C224 306 234 298 234 290Z" fill="#f87171" opacity="0.8"/>
-          <circle cx="140" cy="190" r="18" fill="#0d9488"/>
-          <path d="M131 190 L138 197 L150 182" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="76" cy="280" r="7" fill="#5eead4" opacity="0.4"/>
-          <circle cx="460" cy="200" r="6" fill="#a78bfa" opacity="0.4"/>
-          <circle cx="440" cy="360" r="9" fill="#fbbf24" opacity="0.3"/>
-          <defs>
-            <filter id="bs" x="-10%" y="-10%" width="120%" height="140%">
-              <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="rgba(0,0,0,0.07)"/>
-            </filter>
-          </defs>
-        </svg>
-      </div>
-    </div>
-    <div class="hero-strip">
-      <div class="container strip-inner">
-        <div class="strip-item reveal">
-          <span class="strip-num">¥0</span>
-          <span class="strip-label">老人ホーム紹介は完全無料</span>
-        </div>
-        <div class="strip-div"></div>
-        <div class="strip-item reveal">
-          <span class="strip-num">15<small>年以上</small></span>
-          <span class="strip-label">福祉・介護の現場経験</span>
-        </div>
-        <div class="strip-div"></div>
-        <div class="strip-item reveal">
-          <span class="strip-num">3<small>資格</small></span>
-          <span class="strip-label">社会福祉士など専門資格</span>
-        </div>
-        <div class="strip-div"></div>
-        <div class="strip-item reveal">
-          <span class="strip-num">24<small>h</small></span>
-          <span class="strip-label">以内にご返信します</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- お悩みセクション -->
-  <section class="worry" id="worry">
-    <div class="container">
-      <div class="sec-head">
-        <p class="sec-eyebrow">YOUR WORRIES</p>
-        <h2 class="sec-title">こんなお悩みありませんか？</h2>
-        <p class="sec-sub">一人で抱え込まないでください。私たちが一緒に考えます。</p>
-      </div>
-      <div class="worry-grid">
-        <div class="worry-card reveal">
-          <div class="worry-icon">😔</div>
-          <p>親の介護、<strong>何から始めればいい</strong>かわからない</p>
-        </div>
-        <div class="worry-card reveal">
-          <div class="worry-icon">🤔</div>
-          <p>ケアマネジャーと<strong>うまくいかない</strong>、変えたい</p>
-        </div>
-        <div class="worry-card reveal">
-          <div class="worry-icon">🏠</div>
-          <p>施設に入るべきか、<strong>在宅で続けるべきか</strong>迷っている</p>
-        </div>
-        <div class="worry-card reveal">
-          <div class="worry-icon">😰</div>
-          <p>介護が<strong>つらくて限界</strong>…誰かに話を聞いてほしい</p>
-        </div>
-        <div class="worry-card reveal">
-          <div class="worry-icon">📦</div>
-          <p>実家の片付けや<strong>家財整理</strong>、どう進めればいいか</p>
-        </div>
-        <div class="worry-card reveal">
-          <div class="worry-icon">💰</div>
-          <p>費用が心配で<strong>どこに相談すればいいか</strong>わからない</p>
-        </div>
-      </div>
-      <div class="worry-cta">
-        <p>どれかひとつでも当てはまったら、まずはお気軽にご相談ください。</p>
-        <div class="worry-btns">
-          <a href="https://lin.ee/sNNO4o9" class="btn-line" target="_blank" rel="noopener">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.03 2 11c0 3.44 2 6.44 5.03 8.2L6 22l3.17-1.6C10.04 20.78 11 21 12 21c5.52 0 10-4.03 10-9S17.52 2 12 2z"/></svg>
-            LINEで気軽に相談する
-          </a>
-          <a href="#contact" class="btn-main">お問い合わせ方法を見る <span class="arrow">→</span></a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- サービス -->
-  <section class="services" id="services">
-    <div class="container">
-      <div class="sec-head">
-        <p class="sec-eyebrow">SERVICES</p>
-        <h2 class="sec-title">私たちにできること</h2>
-        <p class="sec-sub">4つの専門サービスで、あらゆる困りごとをサポート</p>
-      </div>
-      <div class="sv-grid">
-        <a href="#contact" class="sv-card sv-blue">
-          <div class="sv-card-top"><div class="sv-num">01</div><span class="sv-free">無料</span></div>
-          <div class="sv-illust">
-            <svg viewBox="0 0 200 140" fill="none">
-              <rect x="40" y="60" width="120" height="72" rx="8" fill="#dbeafe"/>
-              <rect x="56" y="76" width="22" height="26" rx="4" fill="#93c5fd"/>
-              <rect x="90" y="76" width="22" height="26" rx="4" fill="#93c5fd"/>
-              <rect x="74" y="90" width="18" height="42" rx="3" fill="#3b82f6"/>
-              <polygon points="24,62 100,22 176,62" fill="#bfdbfe" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round"/>
-              <circle cx="154" cy="46" r="15" fill="#3b82f6"/>
-              <path d="M146,46 L152,52 L162,38" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="32" cy="110" r="5" fill="#bfdbfe"/>
-              <circle cx="170" cy="90" r="4" fill="#93c5fd"/>
-            </svg>
-          </div>
-          <h3>老人ホーム紹介</h3>
-          <p>希望・予算・場所に合った施設をご提案。見学への無料送迎も何度でも対応します。</p>
-          <ul class="sv-tags">
-            <li>介護付き有料老人ホーム</li><li>サービス付き高齢者向け住宅</li><li>グループホーム</li>
-          </ul>
-          <span class="sv-link">詳しく見る →</span>
-        </a>
-        <a href="#contact" class="sv-card sv-green">
-          <div class="sv-card-top"><div class="sv-num">02</div><span class="sv-free" style="background:#dcfce7;color:#166534;">相談無料</span></div>
-          <div class="sv-illust">
-            <svg viewBox="0 0 200 140" fill="none">
-              <circle cx="72" cy="50" r="20" fill="#d1fae5"/>
-              <rect x="54" y="70" width="36" height="44" rx="10" fill="#6ee7b7"/>
-              <circle cx="136" cy="54" r="17" fill="#d1fae5"/>
-              <rect x="120" y="70" width="32" height="40" rx="8" fill="#34d399"/>
-              <rect x="96" y="16" width="84" height="34" rx="10" fill="white" stroke="#6ee7b7" stroke-width="1.5"/>
-              <polygon points="114,50 126,50 120,60" fill="white" stroke="#6ee7b7" stroke-width="1.5" stroke-linejoin="round"/>
-              <rect x="106" y="26" width="64" height="6" rx="3" fill="#a7f3d0"/>
-              <rect x="106" y="37" width="48" height="6" rx="3" fill="#d1fae5"/>
-              <path d="M75 118 C75 114 70 110 67 113 C64 110 59 114 59 118 C59 124 67 130 67 130 C67 130 75 124 75 118Z" fill="#f87171" opacity="0.7"/>
-            </svg>
-          </div>
-          <h3>介護相談</h3>
-          <p>介護の悩み・手続き・ケアマネ選びまで。信頼できる専門家が親身に対応します。</p>
-          <ul class="sv-tags">
-            <li>介護・福祉の総合相談</li><li>ケアマネージャー紹介</li><li>病院付き添いサポート</li>
-          </ul>
-          <span class="sv-link" style="color:#059669;">詳しく見る →</span>
-        </a>
-        <a href="#contact" class="sv-card sv-amber">
-          <div class="sv-card-top"><div class="sv-num">03</div><span class="sv-free" style="background:#fef3c7;color:#92400e;">見積無料</span></div>
-          <div class="sv-illust">
-            <svg viewBox="0 0 200 140" fill="none">
-              <rect x="30" y="90" width="140" height="42" rx="6" fill="#fde68a"/>
-              <rect x="30" y="90" width="140" height="10" rx="4" fill="#f59e0b"/>
-              <line x1="100" y1="90" x2="100" y2="132" stroke="#f59e0b" stroke-width="1.5"/>
-              <rect x="54" y="60" width="100" height="36" rx="6" fill="#fcd34d"/>
-              <rect x="54" y="60" width="100" height="10" rx="4" fill="#f59e0b"/>
-              <line x1="104" y1="60" x2="104" y2="96" stroke="#f59e0b" stroke-width="1.5"/>
-              <rect x="74" y="32" width="68" height="34" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
-              <circle cx="158" cy="44" r="15" fill="#f59e0b"/>
-              <path d="M150,44 L158,44 M154,39 L159,44 L154,49" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <h3>家財整理</h3>
-          <p>施設入居や相続に伴うお部屋の整理に、福祉目線で丁寧に対応します。</p>
-          <ul class="sv-tags">
-            <li>施設入居前の片付け</li><li>相続・実家の整理</li>
-          </ul>
-          <span class="sv-link" style="color:#d97706;">詳しく見る →</span>
-        </a>
-        <a href="#contact" class="sv-card sv-purple">
-          <div class="sv-card-top"><div class="sv-num">04</div><span class="sv-free" style="background:#ede9fe;color:#6d28d9;">相談無料</span></div>
-          <div class="sv-illust">
-            <svg viewBox="0 0 200 140" fill="none">
-              <circle cx="100" cy="72" r="22" fill="#ede9fe"/>
-              <circle cx="100" cy="64" r="9" fill="#a78bfa"/>
-              <path d="M84,80c0-8 7-12 16-12s16 4 16 12" fill="#c4b5fd"/>
-              <circle cx="34" cy="36" r="14" fill="#ddd6fe"/>
-              <rect x="26" y="32" width="14" height="8" rx="2" fill="#7c3aed"/>
-              <polygon points="24,33 34,26 44,33" fill="#8b5cf6"/>
-              <circle cx="166" cy="36" r="14" fill="#ddd6fe"/>
-              <rect x="161" y="30" width="10" height="12" rx="2" fill="#7c3aed"/>
-              <line x1="166" y1="32" x2="166" y2="40" stroke="white" stroke-width="2"/>
-              <line x1="162" y1="36" x2="170" y2="36" stroke="white" stroke-width="2"/>
-              <circle cx="34" cy="118" r="14" fill="#ddd6fe"/>
-              <circle cx="34" cy="112" r="5" fill="#7c3aed"/>
-              <path d="M24,128c0-5.5 4.5-10 10-10s10 4.5 10 10" fill="#8b5cf6"/>
-              <circle cx="166" cy="118" r="14" fill="#ddd6fe"/>
-              <path d="M160,118 C160,114 163,111 166,111 C169,111 172,114 172,118 C172,122 166,126 166,126 C166,126 160,122 160,118" fill="#7c3aed"/>
-              <line x1="48" y1="42" x2="82" y2="62" stroke="#c4b5fd" stroke-width="1.5" stroke-dasharray="4,3"/>
-              <line x1="152" y1="42" x2="118" y2="62" stroke="#c4b5fd" stroke-width="1.5" stroke-dasharray="4,3"/>
-              <line x1="48" y1="112" x2="82" y2="84" stroke="#c4b5fd" stroke-width="1.5" stroke-dasharray="4,3"/>
-              <line x1="152" y1="112" x2="118" y2="84" stroke="#c4b5fd" stroke-width="1.5" stroke-dasharray="4,3"/>
-            </svg>
-          </div>
-          <h3>困りごとサポート</h3>
-          <p>障がい者・生活困窮者の方を、市役所・地域包括・ケアマネと連携して支援します。</p>
-          <ul class="sv-tags">
-            <li>障がい者・困窮者支援</li><li>行政・福祉機関と連携</li><li>悪質業者からの保護</li>
-          </ul>
-          <span class="sv-link" style="color:#7c3aed;">詳しく見る →</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 選ばれる理由 -->
-  <section class="reasons">
-    <div class="container">
-      <div class="sec-head">
-        <p class="sec-eyebrow">WHY US</p>
-        <h2 class="sec-title">選ばれる4つの理由</h2>
-      </div>
-      <div class="reason-grid">
-        <div class="reason-card reveal">
-          <div class="reason-num">01</div>
-          <div class="reason-icon">🎓</div>
-          <h3>社会福祉士（国家資格）が対応</h3>
-          <p>社会福祉士・介護福祉士・介護支援専門員の資格を持つ専門家が直接対応します。</p>
-        </div>
-        <div class="reason-card reveal">
-          <div class="reason-num">02</div>
-          <div class="reason-icon">🤝</div>
-          <h3>一人ひとりに合わせた提案</h3>
-          <p>マニュアル通りの対応ではなく、あなたとご家族の状況・想い・予算をしっかりヒアリングして最適なご提案をします。</p>
-        </div>
-        <div class="reason-card reveal">
-          <div class="reason-num">03</div>
-          <div class="reason-icon">🚫</div>
-          <h3>無理な営業は一切なし</h3>
-          <p>押しつけの施設紹介や不要なサービス販売は絶対にしません。相談だけで終わってもまったく問題ありません。</p>
-        </div>
-        <div class="reason-card reveal">
-          <div class="reason-num">04</div>
-          <div class="reason-icon">📍</div>
-          <h3>大阪・地域密着で迅速対応</h3>
-          <p>地域のネットワークを活かして、行政・地域包括・医療機関と連携。必要なときに素早く動きます。</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 利用の流れ -->
-  <section class="flow-section">
-    <div class="container">
-      <div class="sec-head">
-        <p class="sec-eyebrow">HOW TO START</p>
-        <h2 class="sec-title">ご利用の流れ</h2>
-        <p class="sec-sub">相談から始めて、最適なサポートへ。</p>
-      </div>
-      <div class="flow-steps">
-        <div class="fs-item reveal">
-          <div class="fs-num">STEP<span>1</span></div>
-          <div class="fs-icon">💬</div>
-          <h3>お問い合わせ</h3>
-          <p>LINEまたはお電話でご連絡ください。LINEは24時間受け付けています。</p>
-        </div>
-        <div class="fs-arrow">→</div>
-        <div class="fs-item reveal">
-          <div class="fs-num">STEP<span>2</span></div>
-          <div class="fs-icon">👂</div>
-          <h3>無料ヒアリング</h3>
-          <p>現在の状況やご要望を丁寧にお聞きします。電話・LINE・対面どれでもOK。</p>
-        </div>
-        <div class="fs-arrow">→</div>
-        <div class="fs-item reveal">
-          <div class="fs-num">STEP<span>3</span></div>
-          <div class="fs-icon">📋</div>
-          <h3>ご提案</h3>
-          <p>あなたに合った最適な解決策をご提案します。無理に進めることはありません。</p>
-        </div>
-        <div class="fs-arrow">→</div>
-        <div class="fs-item reveal">
-          <div class="fs-num">STEP<span>4</span></div>
-          <div class="fs-icon">🚀</div>
-          <h3>サポート開始</h3>
-          <p>ご納得いただけたら、すぐにサポートを始めます。</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- プロフィール -->
-  <section class="about" id="about">
-    <div class="container about-inner">
-      <div class="about-illust-wrap">
-        <svg viewBox="0 0 400 440" fill="none" xmlns="http://www.w3.org/2000/svg" class="about-svg">
-          <rect x="24" y="24" width="352" height="392" rx="28" fill="#f0fdf9"/>
-          <rect x="24" y="24" width="352" height="110" rx="28" fill="#0d9488"/>
-          <rect x="24" y="106" width="352" height="28" fill="#0d9488"/>
-          <circle cx="96" cy="84" r="36" fill="rgba(255,255,255,0.2)" stroke="rgba(255,255,255,0.5)" stroke-width="2"/>
-          <circle cx="96" cy="74" r="15" fill="white" opacity="0.9"/>
-          <path d="M72,110c0-12 10.5-17 24-17s24 5 24 17" fill="white" opacity="0.6"/>
-          <rect x="150" y="56" width="168" height="12" rx="6" fill="rgba(255,255,255,0.7)"/>
-          <rect x="150" y="76" width="128" height="9" rx="4.5" fill="rgba(255,255,255,0.45)"/>
-          <rect x="150" y="92" width="148" height="9" rx="4.5" fill="rgba(255,255,255,0.3)"/>
-          <rect x="44" y="154" width="312" height="52" rx="12" fill="white" stroke="#ccfbef" stroke-width="1.5"/>
-          <rect x="56" y="168" width="80" height="22" rx="6" fill="#0d9488"/>
-          <text x="66" y="183" font-family="'Noto Sans JP',sans-serif" font-size="10" fill="white" font-weight="700">社会福祉士</text>
-          <rect x="148" y="170" width="180" height="8" rx="4" fill="#a7f3d0"/>
-          <rect x="148" y="184" width="140" height="7" rx="3.5" fill="#d1fae5"/>
-          <rect x="44" y="218" width="312" height="52" rx="12" fill="white" stroke="#d1fae5" stroke-width="1.5"/>
-          <rect x="56" y="232" width="80" height="22" rx="6" fill="#059669"/>
-          <text x="61" y="247" font-family="'Noto Sans JP',sans-serif" font-size="10" fill="white" font-weight="700">介護福祉士</text>
-          <rect x="148" y="234" width="160" height="8" rx="4" fill="#bbf7d0"/>
-          <rect x="148" y="248" width="120" height="7" rx="3.5" fill="#d1fae5"/>
-          <rect x="44" y="282" width="312" height="52" rx="12" fill="white" stroke="#fef3c7" stroke-width="1.5"/>
-          <rect x="56" y="296" width="104" height="22" rx="6" fill="#d97706"/>
-          <text x="62" y="311" font-family="'Noto Sans JP',sans-serif" font-size="9" fill="white" font-weight="700">介護支援専門員</text>
-          <rect x="172" y="298" width="148" height="8" rx="4" fill="#fde68a"/>
-          <rect x="172" y="312" width="110" height="7" rx="3.5" fill="#fef3c7"/>
-          <line x1="68" y1="350" x2="68" y2="410" stroke="#5eead4" stroke-width="2"/>
-          <circle cx="68" cy="354" r="5" fill="#0d9488"/>
-          <circle cx="68" cy="374" r="5" fill="#0d9488"/>
-          <circle cx="68" cy="394" r="5" fill="#0d9488"/>
-          <rect x="84" y="347" width="230" height="12" rx="4" fill="#ccfbef"/>
-          <rect x="84" y="367" width="210" height="12" rx="4" fill="#ccfbef"/>
-          <rect x="84" y="387" width="220" height="12" rx="4" fill="#ccfbef"/>
-        </svg>
-        <div class="float-badge fb1">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="#f59e0b"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          <span>経験15年以上</span>
-        </div>
-        <div class="float-badge fb2">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="#ef4444"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
-          <span>大阪地域密着</span>
-        </div>
-      </div>
-      <div class="about-text">
-        <p class="sec-eyebrow">PROFILE</p>
-        <h2 class="sec-title" style="text-align:left;">現場を知っているから、<br>本当の支援ができる。</h2>
-        <p class="about-body">福祉・介護の現場で<strong>15年以上</strong>、大阪の地域で支援に携わってきました。</p>
-        <p class="about-body">「一人で悩む方を減らしたい」——そんな思いから「トータルサポート誠」を立ち上げました。施設の裏側も、制度の使い方も、地域のネットワークも、現場で積み重ねてきた経験があるからこそ、本当に役立つご提案ができます。</p>
-        <div class="career-list">
-          <div class="career-item">
-            <div class="career-dot"></div>
-            <div><strong>特別養護老人ホーム</strong><span>生活相談員として勤務</span></div>
-          </div>
-          <div class="career-item">
-            <div class="career-dot"></div>
-            <div><strong>訪問介護サービス</strong><span>担当責任者として運営</span></div>
-          </div>
-          <div class="career-item">
-            <div class="career-dot"></div>
-            <div><strong>大規模デイサービス</strong><span>管理者・施設長を歴任</span></div>
-          </div>
-        </div>
-        <a href="#contact" class="btn-main" style="display:inline-flex;margin-top:36px;">まずは話してみる <span class="arrow">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <!-- 料金 -->
-  <section class="price" id="price">
-    <div class="container">
-      <div class="sec-head">
-        <p class="sec-eyebrow">PRICING</p>
-        <h2 class="sec-title">料金について</h2>
-        <p class="sec-sub">まずは相談から。費用のことは心配しないでください。</p>
-      </div>
-      <div class="price-grid">
-        <div class="pc free-pc reveal">
-          <div class="pc-top">
-            <div class="pc-icon" style="background:#e6fffa;">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><polyline points="9 22 9 12 15 12 15 22" stroke="#0d9488" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <span class="pc-badge">完全無料</span>
-          </div>
-          <h3>老人ホーム紹介</h3>
-          <div class="pc-price"><span class="pc-yen">¥</span><span class="pc-zero">0</span></div>
-          <p>ご相談から施設入居まで費用なし。施設見学の送迎も無料です。</p>
-          <a href="#contact" class="btn-price-main">無料で相談する →</a>
-        </div>
-        <div class="pc free-pc reveal">
-          <div class="pc-top">
-            <div class="pc-icon" style="background:#f0fdf4;">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <span class="pc-badge" style="background:#d1fae5;color:#065f46;">相談無料</span>
-          </div>
-          <h3>介護・困りごと相談</h3>
-          <div class="pc-price"><span class="pc-yen">¥</span><span class="pc-zero" style="color:#059669;">0</span></div>
-          <p>介護全般・生活困窮・障がい者支援に関するご相談は無料で承ります。</p>
-          <a href="#contact" class="btn-price-main" style="background:#059669;">無料で相談する →</a>
-        </div>
-        <div class="pc reveal">
-          <div class="pc-top">
-            <div class="pc-icon" style="background:#fffbeb;">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z" stroke="#d97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-            </div>
-            <span class="pc-badge" style="background:#fef3c7;color:#92400e;">見積無料</span>
-          </div>
-          <h3>家財整理</h3>
-          <div class="pc-price"><span class="pc-from">80,000<small>円〜</small></span></div>
-          <div class="price-table">
-            <div class="pt-row"><span>1ルーム</span><strong>80,000円〜</strong></div>
-            <div class="pt-row"><span>2LDK</span><strong>270,000円〜</strong></div>
-            <div class="pt-row"><span>3LDK</span><strong>330,000円〜</strong></div>
-          </div>
-          <p class="pt-note">※お見積り無料。合い見積もり推奨します。</p>
-          <a href="#contact" class="btn-price-main" style="background:#d97706;">見積を依頼する →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="faq" id="faq">
-    <div class="container">
-      <div class="sec-head">
-        <p class="sec-eyebrow">FAQ</p>
-        <h2 class="sec-title">よくある質問</h2>
-      </div>
-      <div class="faq-list">
-        <details class="faq-item reveal">
-          <summary><span class="faq-q">Q</span>相談は本当に無料ですか？</summary>
-          <div class="faq-a"><span class="faq-alabel">A</span><p>はい、老人ホーム紹介・介護相談・困りごとサポートの初回相談は完全無料です。費用が発生する場合は、事前にしっかりご説明します。</p></div>
-        </details>
-        <details class="faq-item reveal">
-          <summary><span class="faq-q">Q</span>大阪以外でも対応してもらえますか？</summary>
-          <div class="faq-a"><span class="faq-alabel">A</span><p>基本的には大阪を中心に活動しておりますが、オンライン・電話・LINEでのご相談は全国から承っております。まずはご連絡ください。</p></div>
-        </details>
-        <details class="faq-item reveal">
-          <summary><span class="faq-q">Q</span>どんな相談でも受けてもらえますか？</summary>
-          <div class="faq-a"><span class="faq-alabel">A</span><p>介護・福祉に関するご相談であれば、小さなことでも構いません。「こんなこと聞いてもいいの？」という遠慮は不要です。お気軽にどうぞ。</p></div>
-        </details>
-        <details class="faq-item reveal">
-          <summary><span class="faq-q">Q</span>施設を紹介してもらったら必ず入居しなければなりませんか？</summary>
-          <div class="faq-a"><span class="faq-alabel">A</span><p>もちろんそんなことはありません。見学だけして「やっぱり在宅で頑張ってみます」となっても、費用は一切かかりません。納得いくまで一緒に考えます。</p></div>
-        </details>
-        <details class="faq-item reveal">
-          <summary><span class="faq-q">Q</span>LINEで相談することはできますか？</summary>
-          <div class="faq-a"><span class="faq-alabel">A</span><p>はい。電話が苦手な方でも、LINEのメッセージやスタンプ感覚でお気軽にご相談いただけます。返信は24時間以内に行います。</p></div>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- お問い合わせ -->
-  <section class="contact" id="contact">
-    <div class="container contact-wrap" style="grid-template-columns:minmax(0,640px);justify-content:center;">
-      <div class="contact-lead">
-        <p class="sec-eyebrow" style="color:rgba(255,255,255,0.7);background:rgba(255,255,255,0.12);">CONTACT</p>
-        <h2 class="sec-title" style="color:white;text-align:left;">
-          どんな小さな<br>悩みでも<br>大丈夫です。
-        </h2>
-        <p style="color:rgba(255,255,255,0.75);font-size:0.95rem;line-height:1.9;margin-bottom:32px;">無料でご相談いただけます。<br>秘密は厳守しますので、<br>安心してご連絡ください。</p>
-
-        <!-- LINEボタン大 -->
-        <a href="https://lin.ee/sNNO4o9" class="line-cta-btn" target="_blank" rel="noopener">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.03 2 11c0 3.44 2 6.44 5.03 8.2L6 22l3.17-1.6C10.04 20.78 11 21 12 21c5.52 0 10-4.03 10-9S17.52 2 12 2z"/></svg>
-          LINEでいますぐ相談する
-        </a>
-        <p class="line-sub">電話が苦手な方もLINEなら気軽に話せます</p>
-        <p style="color:white;font-weight:700;margin-bottom:28px;">お電話：<a href="tel:09050945030" style="text-decoration:underline;">090-5094-5030</a></p>
-
-        <div class="flow">
-          <div class="flow-step">
-            <div class="flow-n">1</div>
-            <div><strong>お問い合わせ</strong><p>LINE（24時間受付）またはお電話で</p></div>
-          </div>
-          <div class="flow-step">
-            <div class="flow-n">2</div>
-            <div><strong>無料ヒアリング</strong><p>状況を丁寧にお聞きします</p></div>
-          </div>
-          <div class="flow-step">
-            <div class="flow-n">3</div>
-            <div><strong>サポート開始</strong><p>最適な解決策をご提案</p></div>
-          </div>
-        </div>
-        <div class="contact-promises">
-          <span>🔒 秘密厳守</span>
-          <span>⏰ 24h以内返信</span>
-          <span>🚫 押し売りなし</span>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- フッター -->
-  <footer class="footer">
-    <div class="container footer-inner">
-      <div class="footer-left">
-        <div class="footer-logo">
-          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
-            <rect width="32" height="32" rx="8" fill="#0d9488"/>
-            <circle cx="16" cy="12" r="4.5" fill="white"/>
-            <path d="M7 27c0-5 4-9 9-9s9 4 9 9" stroke="white" stroke-width="2" stroke-linecap="round" fill="none"/>
-          </svg>
-          <span>トータルサポート誠</span>
-        </div>
-        <p>暮らしの困りごとを丸ごとサポート｜大阪</p>
-        <address style="font-style:normal;font-size:.82rem;line-height:1.9;color:rgba(255,255,255,.75);">
-          代表：山崎 翔大<br>
-          所在地：大阪府交野市私部8-6-10<br>
-          電話：<a href="tel:09050945030" style="text-decoration:underline;">090-5094-5030</a>
-        </address>
-      </div>
-      <nav class="footer-nav">
+    <div class="wrap header-in">
+      <a href="#top" class="logo"><svg class="seal" aria-hidden="true"><use href="#seal"/></svg><span>トータルサポート誠</span></a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="nav"><svg class="i i-menu" aria-hidden="true"><use href="#i-menu"/></svg><svg class="i i-x" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <nav class="nav" id="nav" aria-label="メインメニュー">
         <a href="#worry">お悩み</a>
         <a href="#services">サービス</a>
         <a href="#about">プロフィール</a>
         <a href="#price">料金</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact">お問い合わせ</a>
+        <a href="#faq">よくある質問</a>
+        <a href="tel:09050945030" class="nav-tel"><svg class="i i-phone" aria-hidden="true"><use href="#i-phone"/></svg>090-5094-5030</a>
       </nav>
     </div>
-    <div class="footer-copy">
-      <div class="container">&copy; 2026 トータルサポート誠. All rights reserved.</div>
+  </header>
+
+  <main id="main">
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="hero-text">
+        <h1><span>「どうしたらいいか</span><span>わからない」</span><span>その一言から、</span><span>始めましょう。</span></h1>
+        <p class="hero-desc">老人ホーム探し、介護の相談、家財整理、生活の困りごとまで。大阪の社会福祉士・介護福祉士が、まるごとサポートします。</p>
+        <div class="btns">
+          <a href="https://lin.ee/sNNO4o9" class="btn btn-line" target="_blank" rel="noopener"><svg class="i i-message-circle" aria-hidden="true"><use href="#i-message-circle"/></svg>LINEで無料相談</a>
+          <a href="tel:09050945030" class="btn btn-ghost"><svg class="i i-phone" aria-hidden="true"><use href="#i-phone"/></svg>電話で相談</a>
+        </div>
+        <p class="hero-note">ご相談・老人ホーム紹介は無料です。無理な営業はせず、秘密は必ず守ります。</p>
+      </div>
+      <div class="hero-art"><svg viewBox="0 0 560 560" role="img" aria-label="山の見える窓辺のテーブルに、湯のみが二つ並んでいる">
+  <defs><clipPath id="win"><path d="M70 430V250a210 210 0 0 1 420 0v180z"/></clipPath></defs>
+  <g clip-path="url(#win)">
+    <rect x="70" y="40" width="420" height="390" fill="#D8ECE8"/>
+    <circle cx="372" cy="158" r="42" fill="#F3B640"/>
+    <path d="M150 140h58a15 15 0 0 0 0-30h-4a24 24 0 0 0-46-4 17 17 0 0 0-8 34z" fill="#fff"/>
+    <path d="M60 330c60-70 110-116 160-116 46 0 74 40 118 40 40 0 80-34 160-20v200H60z" fill="#9CCBBE"/>
+    <path d="M60 372c70-52 140-60 214-34 80 28 150 10 226-34v130H60z" fill="#5FA594"/>
+    <g fill="#fff"><path d="M98 376v-26l22-18 22 18v26z"/><path d="M252 372v-34l28-22 28 22v34z"/></g>
+    <g fill="#17564C"><path d="M92 354l28-24 28 24-4 5-24-20-24 20z"/><path d="M245 342l35-29 35 29-4 5-31-25-31 25z"/></g>
+    <g fill="#F3B640"><rect x="114" y="354" width="12" height="12" rx="1"/><rect x="259" y="346" width="13" height="13" rx="1"/><rect x="289" y="346" width="13" height="13" rx="1"/></g>
+    <g fill="#2E7A6B"><ellipse cx="154" cy="362" rx="11" ry="18"/><ellipse cx="408" cy="352" rx="14" ry="22"/></g>
+    <path d="M60 390c120-28 280-22 440-6v60H60z" fill="#2E7A6B"/>
+  </g>
+  <path d="M70 430V250a210 210 0 0 1 420 0v180" fill="none" stroke="#17564C" stroke-width="12"/>
+  <path d="M280 42v388M72 262h416" stroke="#17564C" stroke-width="7"/>
+  <rect x="24" y="424" width="512" height="26" rx="13" fill="#E3B27E"/>
+  <path d="M62 450h436v14a10 10 0 0 1-10 10H72a10 10 0 0 1-10-10z" fill="#C48E58"/>
+  <path d="M96 474h26l-8 74h-16zM438 474h26l-2 74h-16z" fill="#C48E58"/>
+  <g class="steam" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M196 338c-9-11 9-17 0-30"/><path d="M216 338c-9-11 9-17 0-30"/><path d="M348 338c-9-11 9-17 0-30"/><path d="M368 338c-9-11 9-17 0-30"/></g>
+  <g><path d="M174 354h64v44a24 24 0 0 1-24 24h-16a24 24 0 0 1-24-24z" fill="#fff"/><path d="M174 376h64v13h-64z" fill="#1F7566"/><ellipse cx="206" cy="354" rx="32" ry="7" fill="#EAF3F0"/><ellipse cx="206" cy="355" rx="25" ry="4.5" fill="#A9BF56"/><rect x="190" y="420" width="32" height="6" rx="2" fill="#DCE8E4"/></g>
+  <g><path d="M326 354h64v44a24 24 0 0 1-24 24h-16a24 24 0 0 1-24-24z" fill="#F3B640"/><path d="M326 376h64v13h-64z" fill="#fff"/><ellipse cx="358" cy="354" rx="32" ry="7" fill="#F9D58D"/><ellipse cx="358" cy="355" rx="25" ry="4.5" fill="#A9BF56"/><rect x="342" y="420" width="32" height="6" rx="2" fill="#D79A28"/></g>
+  <g><path d="M446 424c-2-36 0-62 6-88" fill="none" stroke="#17564C" stroke-width="4" stroke-linecap="round"/><path d="M449 372c-26 2-38-12-38-30 22 0 38 10 38 30zM450 354c4-24 20-34 40-32 0 22-14 34-40 32zM452 338c-14-14-14-32-2-46 14 12 16 30 2 46z" fill="#3E9180"/><path d="M426 388h42l-6 36h-30z" fill="#fff"/><rect x="422" y="382" width="50" height="10" rx="4" fill="#EAF3F0"/></g>
+</svg>
+</div>
     </div>
+    <div class="wrap">
+      <dl class="facts">
+        <div><dt>老人ホーム紹介</dt><dd>無料</dd></div>
+        <div><dt>福祉・介護の現場経験</dt><dd><b>15</b>年以上</dd></div>
+        <div><dt>福祉・介護の専門資格</dt><dd><b>3</b>資格</dd></div>
+        <div><dt>ご相談へのお返事</dt><dd><b>24</b>時間以内</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="sec worry" id="worry">
+    <div class="wrap split">
+      <div class="split-head">
+        <h2>こんなお悩み<br>ありませんか？</h2>
+        <p>一人で抱え込まないでください。どれかひとつでも当てはまったら、お気軽にご相談ください。</p>
+      </div>
+      <ul class="worry-list">
+        <li>親の介護、何から始めればいいかわからない</li>
+        <li>ケアマネジャーとうまくいかない、変えたい</li>
+        <li>施設に入るべきか、在宅で続けるべきか迷っている</li>
+        <li>介護がつらくて限界。誰かに話を聞いてほしい</li>
+        <li>実家の片付けや家財整理、どう進めればいいか</li>
+        <li>費用が心配で、どこに相談すればいいかわからない</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="services">
+    <div class="wrap">
+      <div class="head"><h2>私たちにできること</h2><p>4つのサービスで、暮らしの困りごとを支えます。</p></div>
+      <div class="services">
+        <article class="sv">
+          <div class="ico"><svg class="i i-house-heart" aria-hidden="true"><use href="#i-house-heart"/></svg></div>
+          <div class="sv-main"><h3>老人ホーム紹介<span class="tag">無料</span></h3>
+          <p>希望・予算・場所に合った施設をご提案。見学への無料送迎も何度でも対応します。</p></div>
+          <ul><li>介護付き有料老人ホーム</li><li>サービス付き高齢者向け住宅</li><li>グループホーム</li></ul>
+        </article>
+        <article class="sv">
+          <div class="ico"><svg class="i i-messages-square" aria-hidden="true"><use href="#i-messages-square"/></svg></div>
+          <div class="sv-main"><h3>介護相談<span class="tag">相談無料</span></h3>
+          <p>介護の悩み・手続き・ケアマネ選びまで。信頼できる専門家が親身に対応します。</p></div>
+          <ul><li>介護・福祉の総合相談</li><li>ケアマネジャー紹介</li><li>病院付き添いサポート</li></ul>
+        </article>
+        <article class="sv">
+          <div class="ico"><svg class="i i-package-open" aria-hidden="true"><use href="#i-package-open"/></svg></div>
+          <div class="sv-main"><h3>家財整理<span class="tag">見積無料</span></h3>
+          <p>施設入居や相続に伴うお部屋の整理に、福祉の目線で丁寧に対応します。</p></div>
+          <ul><li>施設入居前の片付け</li><li>相続・実家の整理</li><li>処分は許可業者と提携</li></ul>
+        </article>
+        <article class="sv">
+          <div class="ico"><svg class="i i-umbrella" aria-hidden="true"><use href="#i-umbrella"/></svg></div>
+          <div class="sv-main"><h3>困りごとサポート<span class="tag">相談無料</span></h3>
+          <p>障がいのある方・生活にお困りの方を、市役所・地域包括・ケアマネと連携して支援します。</p></div>
+          <ul><li>障がい者・困窮者支援</li><li>行政・福祉機関と連携</li><li>悪質業者からの保護</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec reasons">
+    <div class="wrap">
+      <div class="head"><h2>選ばれる4つの理由</h2></div>
+      <div class="reason-grid">
+        <div class="rs"><svg class="i i-award" aria-hidden="true"><use href="#i-award"/></svg><div><h3>社会福祉士（国家資格）が対応</h3><p>社会福祉士・介護福祉士・介護支援専門員の資格を持つ専門家が直接対応します。</p></div></div>
+        <div class="rs"><svg class="i i-clipboard-check" aria-hidden="true"><use href="#i-clipboard-check"/></svg><div><h3>一人ひとりに合わせた提案</h3><p>マニュアル通りではなく、ご本人とご家族の状況・想い・予算をしっかりお聞きしてご提案します。</p></div></div>
+        <div class="rs"><svg class="i i-shield-check" aria-hidden="true"><use href="#i-shield-check"/></svg><div><h3>無理な営業は一切なし</h3><p>押しつけの施設紹介や不要なサービス販売はしません。相談だけで終わってもまったく問題ありません。</p></div></div>
+        <div class="rs"><svg class="i i-map-pin" aria-hidden="true"><use href="#i-map-pin"/></svg><div><h3>大阪・地域密着で迅速対応</h3><p>地域のネットワークを活かして、行政・地域包括・医療機関と連携。必要なときに素早く動きます。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="flow">
+    <div class="wrap">
+      <div class="head"><h2>ご利用の流れ</h2></div>
+      <ol class="flow">
+        <li><div class="ico"><svg class="i i-message-circle" aria-hidden="true"><use href="#i-message-circle"/></svg></div><h3>お問い合わせ</h3><p>LINEまたはお電話でご連絡ください。LINEは24時間受け付けています。</p></li>
+        <li><div class="ico"><svg class="i i-coffee" aria-hidden="true"><use href="#i-coffee"/></svg></div><h3>無料ヒアリング</h3><p>現在の状況やご要望を丁寧にお聞きします。電話・LINE・対面のどれでも大丈夫です。</p></li>
+        <li><div class="ico"><svg class="i i-file-text" aria-hidden="true"><use href="#i-file-text"/></svg></div><h3>ご提案</h3><p>あなたに合った解決策をご提案します。無理に進めることはありません。</p></li>
+        <li><div class="ico"><svg class="i i-sprout" aria-hidden="true"><use href="#i-sprout"/></svg></div><h3>サポート開始</h3><p>ご納得いただけたら、すぐにサポートを始めます。</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="sec about" id="about">
+    <div class="wrap about-in">
+      <div class="card">
+        <svg class="seal" aria-hidden="true"><use href="#seal"/></svg>
+        <p class="card-role">トータルサポート誠 代表</p>
+        <p class="card-name">山崎 翔大</p>
+        <ul><li>社会福祉士</li><li>介護福祉士</li><li>介護支援専門員</li></ul>
+      </div>
+      <div>
+        <h2>現場を知っているから、<br>本当の支援ができる。</h2>
+        <p>福祉・介護の現場で15年以上、大阪の地域で支援に携わってきました。</p>
+        <p>「一人で悩む方を減らしたい」。そんな思いから「トータルサポート誠」を立ち上げました。施設の裏側も、制度の使い方も、地域のネットワークも、現場で積み重ねてきた経験があるからこそ、本当に役立つご提案ができます。</p>
+        <dl class="career">
+          <div><dt>特別養護老人ホーム</dt><dd>生活相談員として勤務</dd></div>
+          <div><dt>訪問介護サービス</dt><dd>担当責任者として運営</dd></div>
+          <div><dt>大規模デイサービス</dt><dd>管理者・施設長を歴任</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="price">
+    <div class="wrap">
+      <div class="head"><h2>料金について</h2><p>費用がかかる場合は、必ず事前にご説明します。</p></div>
+      <div class="price">
+        <div class="free">
+          <div><h3>老人ホーム紹介</h3><p class="yen">0<small>円</small></p><p>ご相談から施設入居まで費用なし。施設見学の送迎も無料です。</p></div>
+          <div><h3>介護・困りごと相談</h3><p class="yen">0<small>円</small></p><p>介護全般・生活困窮・障がい者支援に関するご相談は無料で承ります。</p></div>
+        </div>
+        <div class="paid">
+          <h3>家財整理<span class="tag">見積無料</span></h3>
+          <table>
+            <caption class="vh">家財整理の料金の目安</caption>
+            <tr><th scope="row">1ルーム</th><td>80,000<small>円〜</small></td></tr>
+            <tr><th scope="row">2LDK</th><td>270,000<small>円〜</small></td></tr>
+            <tr><th scope="row">3LDK</th><td>330,000<small>円〜</small></td></tr>
+          </table>
+          <p>他社との相見積もりも歓迎です。</p>
+          <p class="permit"><svg class="i i-shield-check" aria-hidden="true"><use href="#i-shield-check"/></svg><span>不用品の処分は、許可を持つ一般廃棄物・産業廃棄物の収集運搬業者と提携して行います。</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec faq" id="faq">
+    <div class="wrap split">
+      <div class="split-head"><h2>よくある質問</h2></div>
+      <div>
+        <details><summary>相談は本当に無料ですか？<svg class="i i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>はい、老人ホーム紹介・介護相談・困りごとサポートの初回相談は完全無料です。費用が発生する場合は、事前にしっかりご説明します。</p></details>
+        <details><summary>大阪以外でも対応してもらえますか？<svg class="i i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>基本的には大阪を中心に活動しておりますが、オンライン・電話・LINEでのご相談は全国から承っております。まずはご連絡ください。</p></details>
+        <details><summary>どんな相談でも受けてもらえますか？<svg class="i i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>介護・福祉に関するご相談であれば、小さなことでも構いません。「こんなこと聞いてもいいの？」という遠慮は不要です。お気軽にどうぞ。</p></details>
+        <details><summary>施設を紹介してもらったら必ず入居しなければなりませんか？<svg class="i i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>もちろんそんなことはありません。見学だけして「やっぱり在宅で頑張ってみます」となっても、費用は一切かかりません。納得いくまで一緒に考えます。</p></details>
+        <details><summary>LINEで相談することはできますか？<svg class="i i-plus" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>はい。電話が苦手な方でも、LINEのメッセージやスタンプ感覚でお気軽にご相談いただけます。返信は24時間以内に行います。</p></details>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-in">
+      <div>
+        <h2>どんな小さな悩みでも<br>大丈夫です。</h2>
+        <p>無料でご相談いただけます。秘密は厳守しますので、安心してご連絡ください。</p>
+      </div>
+      <div class="ways">
+        <a href="https://lin.ee/sNNO4o9" class="way way-line" target="_blank" rel="noopener"><svg class="i i-message-circle" aria-hidden="true"><use href="#i-message-circle"/></svg><span><b>LINEで相談する</b><small>24時間受付。電話が苦手な方もお気軽に</small></span></a>
+        <a href="tel:09050945030" class="way"><svg class="i i-phone" aria-hidden="true"><use href="#i-phone"/></svg><span><b>090-5094-5030</b><small>お電話で直接お話しいただけます</small></span></a>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-in">
+      <div>
+        <p class="logo"><svg class="seal" aria-hidden="true"><use href="#seal"/></svg><span>トータルサポート誠</span></p>
+        <address>代表：山崎 翔大<br>所在地：大阪府交野市私部8-6-10<br>電話：<a href="tel:09050945030">090-5094-5030</a></address>
+      </div>
+      <nav aria-label="フッターメニュー"><a href="#worry">お悩み</a><a href="#services">サービス</a><a href="#about">プロフィール</a><a href="#price">料金</a><a href="#faq">よくある質問</a><a href="#contact">お問い合わせ</a></nav>
+    </div>
+    <p class="copy">&copy; 2026 トータルサポート誠</p>
   </footer>
 
-  <!-- LINE固定ボタン -->
-  <a href="https://lin.ee/sNNO4o9" class="line-float" target="_blank" rel="noopener" aria-label="LINEで相談する">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.03 2 11c0 3.44 2 6.44 5.03 8.2L6 22l3.17-1.6C10.04 20.78 11 21 12 21c5.52 0 10-4.03 10-9S17.52 2 12 2z"/></svg>
-    LINEで相談
-  </a>
+  <div class="mbar">
+    <a href="tel:09050945030"><svg class="i i-phone" aria-hidden="true"><use href="#i-phone"/></svg>電話する</a>
+    <a href="https://lin.ee/sNNO4o9" class="mbar-line" target="_blank" rel="noopener"><svg class="i i-message-circle" aria-hidden="true"><use href="#i-message-circle"/></svg>LINEで相談</a>
+  </div>
 
   <script>
-    const toggle = document.getElementById('navToggle');
-    const nav = document.getElementById('nav');
-    toggle.addEventListener('click', () => {
-      nav.classList.toggle('open');
-      toggle.classList.toggle('active');
-    });
-    nav.querySelectorAll('a').forEach(l => l.addEventListener('click', () => {
-      nav.classList.remove('open');
-      toggle.classList.remove('active');
-    }));
-
-    // スクロールアニメーション
-    const io = new IntersectionObserver(entries => {
-      entries.forEach((e, i) => {
-        if (e.isIntersecting) {
-          setTimeout(() => e.target.classList.add('in'), e.target.dataset.delay || 0);
-          io.unobserve(e.target);
-        }
-      });
-    }, { threshold: 0.08 });
-    document.querySelectorAll('.reveal').forEach((el, i) => {
-      // 同じ親の中での順番に応じたディレイ
-      const siblings = Array.from(el.parentElement.querySelectorAll('.reveal'));
-      const idx = siblings.indexOf(el);
-      el.dataset.delay = idx * 80;
-      io.observe(el);
-    });
-
-    // FAQ アコーディオン（details/summary はネイティブで動作）
+    const t = document.getElementById('navToggle'), n = document.getElementById('nav');
+    const set = o => { n.classList.toggle('open', o); t.setAttribute('aria-expanded', o); t.setAttribute('aria-label', o ? 'メニューを閉じる' : 'メニューを開く'); };
+    t.addEventListener('click', () => set(!n.classList.contains('open')));
+    n.addEventListener('click', e => { if (e.target.closest('a')) set(false); });
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
   </script>
 </body>
 </html>

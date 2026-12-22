@@ -102,7 +102,7 @@
             <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.03 2 11c0 3.44 2 6.44 5.03 8.2L6 22l3.17-1.6C10.04 20.78 11 21 12 21c5.52 0 10-4.03 10-9S17.52 2 12 2z"/></svg>
             LINEで無料相談
           </a>
-          <a href="#contact" class="btn-main">無料相談フォーム <span class="arrow">→</span></a>
+          <a href="#contact" class="btn-main">無料で相談する <span class="arrow">→</span></a>
         </div>
         <p class="hero-note">無理な営業は一切ありません。秘密厳守です。</p>
       </div>
@@ -224,7 +224,7 @@
             <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.03 2 11c0 3.44 2 6.44 5.03 8.2L6 22l3.17-1.6C10.04 20.78 11 21 12 21c5.52 0 10-4.03 10-9S17.52 2 12 2z"/></svg>
             LINEで気軽に相談する
           </a>
-          <a href="#contact" class="btn-main">フォームで相談する <span class="arrow">→</span></a>
+          <a href="#contact" class="btn-main">お問い合わせ方法を見る <span class="arrow">→</span></a>
         </div>
       </div>
     </div>
@@ -390,7 +390,7 @@
           <div class="fs-num">STEP<span>1</span></div>
           <div class="fs-icon">💬</div>
           <h3>お問い合わせ</h3>
-          <p>LINEまたはフォームからご連絡。24時間受け付けています。</p>
+          <p>LINEまたはお電話でご連絡ください。LINEは24時間受け付けています。</p>
         </div>
         <div class="fs-arrow">→</div>
         <div class="fs-item reveal">
@@ -621,7 +621,7 @@
 
   <!-- お問い合わせ -->
   <section class="contact" id="contact">
-    <div class="container contact-wrap">
+    <div class="container contact-wrap" style="grid-template-columns:minmax(0,640px);justify-content:center;">
       <div class="contact-lead">
         <p class="sec-eyebrow" style="color:rgba(255,255,255,0.7);background:rgba(255,255,255,0.12);">CONTACT</p>
         <h2 class="sec-title" style="color:white;text-align:left;">
@@ -640,7 +640,7 @@
         <div class="flow">
           <div class="flow-step">
             <div class="flow-n">1</div>
-            <div><strong>お問い合わせ</strong><p>LINE・フォームから24時間受付</p></div>
+            <div><strong>お問い合わせ</strong><p>LINE（24時間受付）またはお電話で</p></div>
           </div>
           <div class="flow-step">
             <div class="flow-n">2</div>
@@ -658,41 +658,6 @@
         </div>
       </div>
 
-      <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-        <!-- ※ Formspree登録後、YOUR_FORM_IDを実際のIDに置き換えてください -->
-        <h3 class="form-title">無料相談フォーム</h3>
-        <div class="frow">
-          <div class="fg">
-            <label>お名前 <span class="req">必須</span></label>
-            <input type="text" name="name" placeholder="山田 太郎" required>
-          </div>
-          <div class="fg">
-            <label>電話番号</label>
-            <input type="tel" name="phone" placeholder="090-0000-0000">
-          </div>
-        </div>
-        <div class="fg">
-          <label>メールアドレス <span class="req">必須</span></label>
-          <input type="email" name="email" placeholder="example@email.com" required>
-        </div>
-        <div class="fg">
-          <label>ご相談の種類</label>
-          <select name="category">
-            <option value="">選択してください</option>
-            <option>老人ホーム紹介</option>
-            <option>介護相談</option>
-            <option>家財整理</option>
-            <option>困りごとサポート</option>
-            <option>その他</option>
-          </select>
-        </div>
-        <div class="fg">
-          <label>ご相談内容 <span class="req">必須</span></label>
-          <textarea name="message" rows="5" placeholder="お困りの状況をお気軽にご記入ください。" required></textarea>
-        </div>
-        <button type="submit" class="btn-submit">送信する →</button>
-        <p class="fnote">内容はすべて秘密厳守。24時間以内にご返信いたします。</p>
-      </form>
     </div>
   </section>
 
